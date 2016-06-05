@@ -11,4 +11,4 @@ If a user is not logged in he can not make real likes in the books only likes fo
 Anonymous users can't comment or review the books because of the better and honest review.
 
 ## Diagram
-![Diagram](http://postimg.org/image/c2ef1bqm3/)
+![Diagram](http://s33.postimg.org/j5magxw1r/diagram.png)
